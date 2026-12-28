@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cercle Laudato Si Arrupe Valencia//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:circulo-laudato-si-20270113@eucaristiaarrupevlc.com
+DTSTAMP:20261228T123500Z
+DTSTART:20270113T180000Z
+DTEND:20270113T193000Z
+SUMMARY:Círculo Laudato Si'
+LOCATION:Sala Loyola\, Centro Arrupe\, Gran Vía Fernando el Católico 78
+ \, 46008 València
+DESCRIPTION:Primera de las dos reuniones sobre Magnifica humanitas a la l
+ uz de Laudato si'. Cuadernillo: https://eucaristiaarrupevlc.com/cuaderni
+ llo-1-mh-43.html
+URL:https://eucaristiaarrupevlc.com/cuadernillo-1-mh-43.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Círculo Laudato Si'
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
